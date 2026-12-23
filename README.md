@@ -1,2 +1,2 @@
 # Shamsher
-This is a my first repository
+This is a my first git repository
